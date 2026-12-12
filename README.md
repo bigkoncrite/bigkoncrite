@@ -1,16 +1,13 @@
-## Hi there 👋
+# James Oyuke
 
-<!--
-**bigkoncrite/bigkoncrite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M&A adviser who builds his own tools with AI agents.
+I design, direct and test; AI writes most of the code.
 
-Here are some ideas to get you started:
+## What I've built (private repos)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **PCS Engine**: decision tool for put credit spreads. React/Vite front end, Python backend, IBKR and tastytrade data.
+- **Banker OS**: private deal-management workspace.
+
+## How I work
+
+Claude for building and review. I care about data that can be traced, checks before actions and tools that run with little supervision.
