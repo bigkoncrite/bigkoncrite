@@ -5,7 +5,7 @@ I design, direct and test; AI writes most of the code.
 
 ## What I've built (private repos)
 
-- **PCS Engine**: decision tool for put credit spreads. React/Vite front end, Python backend, IBKR and tastytrade data.
+- **PCS Engine**: decision tool for put credit spreads. React/Vite front end, Python backend, IBKR and tastytrade data. [Overview](https://github.com/bigkoncrite/pcs-engine-showcase)
 - **Banker OS**: private deal-management workspace.
 
 ## How I work
